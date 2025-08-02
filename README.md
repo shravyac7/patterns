@@ -1,0 +1,2 @@
+# patterns
+printing stars
